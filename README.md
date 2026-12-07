@@ -4,9 +4,7 @@ An interactive browser experiment that uses hand gestures and a webcam to contro
 
 Built with MediaPipe Hand Landmarker, Three.js, WebGL shaders, and Vite, it combines the live camera feed with a glowing, posterized frame that responds naturally to movement.
 
-This repository is maintained by **Tanak Solanki (@tanak-pixel)** and is a customized derivative of the original [Neon Hand Frame project](https://github.com/tubakhxn/Neon-Hand-Frame) created by **Tuba Khan (@tubakhxn)**.
 
-You can view this customized project at [tanak-pixel/Neon-Hand](https://github.com/tanak-pixel/Neon-Hand).
 
 ## Features
 
